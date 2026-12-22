@@ -30,13 +30,13 @@ int main(int argc, char **argv)
     int mode = atoi(argv[2]);
 
     clock_t part_one_start = clock(); 
-    long part_one_solution = part_one(input);
+    int part_one_solution = part_one(input);
     clock_t part_one_end = clock();
 
     double part_one_exec_time = ((double)(part_one_end - part_one_start)) / CLOCKS_PER_SEC;
 
     clock_t part_two_start = clock();
-    long part_two_solution = part_two(input);
+    int part_two_solution = part_two(input);
     clock_t part_two_end = clock();
 
     double part_two_exec_time = ((double)(part_two_end - part_two_start)) / CLOCKS_PER_SEC;
@@ -45,8 +45,8 @@ int main(int argc, char **argv)
     assert(part_two_solution == 1352);
 
     if (mode == RUN) {
-        printf("[%.6f s] Part One solution is %ld\n", part_one_exec_time, part_one_solution);
-        printf("[%.6f s] Part Two solution is %ld\n", part_two_exec_time, part_two_solution);
+        printf("[%.6f s] Part One solution is %d\n", part_one_exec_time, part_one_solution);
+        printf("[%.6f s] Part Two solution is %d\n", part_two_exec_time, part_two_solution);
     } else if (mode == TEST) {
         printf("Solutions for 2024 Day 08 are correct [P1 %.6f s | P2 %.6f s]\n",
                 part_one_exec_time,
